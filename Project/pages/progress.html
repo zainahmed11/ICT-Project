@@ -24,9 +24,7 @@
       <section>
         <h2>Progress Tracker</h2>
         <p>Log your workouts and keep track of your progress.</p>
-      </section>
 
-      <section>
         <h2>Log a Workout</h2>
 
         <form>
@@ -44,13 +42,11 @@
           </select>
 
           <label for="duration">Duration (minutes)</label>
-          <input type="number" id="duration" />
+          <input type="number" min="1" id="duration" />
 
           <button type="button" onclick="addWorkout()">Add Workout</button>
         </form>
-      </section>
 
-      <section>
         <h2>Your Progress</h2>
         <p>Total Workouts: <span id="totalWorkouts">0</span></p>
         <p>Total Minutes: <span id="totalMinutes">0</span></p>
